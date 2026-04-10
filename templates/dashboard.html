@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Revenue Dashboard</title>
+</head>
+<body>
+
+<h2>Revenue Analytics</h2>
+
+<table border="1">
+<tr>
+    <th>Date</th>
+    <th>Total Revenue</th>
+</tr>
+
+{% for row in data %}
+<tr>
+    <td>{{ row.day }}</td>
+    <td>{{ row.total_revenue }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

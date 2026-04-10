@@ -1,0 +1,57 @@
+body{
+    font-family: Arial;
+    padding:20px;
+}
+table{
+    border-collapse: collapse;
+}
+th,td{
+    padding:10px;
+}
+body{
+    font-family: Arial;
+    background:#f4f6f8;
+    text-align:center;
+}
+
+.container{
+    margin-top:100px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 20px;
+    margin:10px;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#0056b3;
+}
+
+.login-box{
+    width:300px;
+    margin:120px auto;
+    padding:20px;
+    background:white;
+    box-shadow:0 0 10px gray;
+}
+
+input{
+    width:90%;
+    padding:8px;
+}
+
+button{
+    padding:10px 15px;
+    background:green;
+    color:white;
+    border:none;
+}
+
+.error{
+    color:red;
+}  
